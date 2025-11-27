@@ -1,0 +1,115 @@
+body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f5f7fb;
+        color: #333;
+        text-align: center;
+    }
+
+    /* Header logo + title */
+    .header {
+        padding: 40px 20px 20px;
+    }
+
+    .logo {
+        width: 60px;
+        margin-bottom: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+        margin: 10px 0;
+    }
+
+    /* Search bar section */
+    .search-container {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+        gap: 10px;
+    }
+
+    .search-box {
+        width: 350px;
+        padding: 12px 15px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+        outline: none;
+    }
+
+    .flag-btn {
+        padding: 8px 12px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        background: white;
+        cursor: pointer;
+    }
+
+    .search-btn {
+        padding: 12px 20px;
+        background-color: #0057d8;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    /* Description text */
+    .description {
+        margin: 18px 0 40px;
+        color: #666;
+        font-size: 15px;
+    }
+
+    /* Category grid */
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+        gap: 25px;
+        padding: 0 40px 40px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    .card {
+        background: white;
+        padding: 25px 15px;
+        border-radius: 14px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        transition: transform 0.2s;
+        cursor: pointer;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .card img {
+        height: 70px;
+        margin-bottom: 10px;
+    }
+
+    .card-title {
+        font-size: 17px;
+        font-weight: bold;
+        color: #444;
+    }
+
+    /* Footer download section */
+    .footer {
+        margin-top: 40px;
+        padding: 20px;
+        background: #eaf0ff;
+        border-top: 1px solid #dfe7ff;
+    }
+
+    .download-btn {
+        background: white;
+        padding: 12px 20px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        cursor: pointer;
+        margin-top: 10px;
+    }
